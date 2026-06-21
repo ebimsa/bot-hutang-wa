@@ -1,0 +1,6 @@
+2026/06/21-00:57:17.661 432c Reusing MANIFEST C:\project\chat-wa-otomatis\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/06/21-00:57:17.667 432c Recovering log #11
+2026/06/21-00:57:17.670 432c Reusing old log C:\project\chat-wa-otomatis\.wwebjs_auth\session\Default\Local Storage\leveldb/000011.log 
+2026/06/21-00:57:31.662 3d74 Level-0 table #15: started
+2026/06/21-00:57:31.667 3d74 Level-0 table #15: 14500 bytes OK
+2026/06/21-00:57:31.670 3d74 Delete type=0 #11

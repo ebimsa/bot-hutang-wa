@@ -1,0 +1,21 @@
+[
+    {
+        "nama": "Jagat",
+        "nomor": "272455595757609",
+        "jumlah": "100000",
+        "tanggal": "02-07-2026",
+        "rutin": false,
+        "jadwal": "02-07-2026 10:00",
+        "status": "pending"
+    },
+    {
+        "nama": "Enggal",
+        "nomor": "96469344321610@lid",
+        "jumlah": "10000",
+        "tanggal": "21-06-2026",
+        "rutin": false,
+        "jadwal": "21-06-2026 01:08",
+        "status": "sukses",
+        "waktu_terkirim": "21-06-2026 01:08"
+    }
+]
